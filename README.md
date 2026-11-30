@@ -1,7 +1,6 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Osama AL-Hajj — AI Engineer, Mobile & Web Developer" width="100%" />
 </div>
-
 <div align="center">
   <br />
 
