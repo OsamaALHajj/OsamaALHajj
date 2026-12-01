@@ -1,37 +1,66 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Osama%20AL-Hajj&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Mobile%20App%20Engineer&descAlignY=60&descAlign=50)
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Osama+%F0%9F%91%8B;Flutter+%26+AI+Developer+%F0%9F%93%B1;Open+Source+Maintainer+%F0%9F%92%BB;Always+Learning%2C+Always+Building+%F0%9F%9A%80)](https://git.io/typing-svg)
+# Osama AL-Hajj
 
-<p align="center">
-  <a href="https://github.com/OsamaALHajj">
-    <img src="https://img.shields.io/badge/GitHub-OsamaALHajj-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/OsamaALHajj/awesome-arabic-ai">
-    <img src="https://img.shields.io/badge/🤖_Maintainer-Awesome_Arabic_AI-00D9FF?style=for-the-badge" alt="Awesome Arabic AI" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=OsamaALHajj&style=for-the-badge&color=blue" alt="Profile Views" />
-</p>
+**Software Developer — Flutter & Applied AI**
 
----
+Mobile products and AI systems, built to ship.
 
-## 🧑‍💻 About Me
+`Dhamar, Yemen` · `B.Sc. Computer Science, Thamar University` · `Software Developer @ IOAPP`
 
-```typescript
-const osama = {
-    pronouns: "He/Him",
-    location: "Dhamar, Yemen 🇾🇪",
-    education: "B.Sc. Computer Science — Thamar University",
-    role: "Intermediate Software Developer",
-    company: "Input-Output-Application (IOAPP)",
-    currentlyWorkingOn: [
-        "🦈 Shark-Space — Investor & Entrepreneur Platform",
-        "🌟 Awesome Arabic AI — Curated Arabic AI Resources Hub",
-        "🤖 AI-powered Computer Vision systems",
-        "📱 Cross-platform Flutter applications"
-    ],
-    currentlyLearning: ["Advanced ML", "System Design", "Cloud Architecture"],
-    lookingToCollaborateOn: ["Open-source Flutter projects", "AI/ML research", "Arabic NLP"],
-    askMeAbout: ["Flutter", "Dart", "Python", "AI/CV", "Arabic AI", "IT Support"],
-    funFact: "I turn caffeine ☕ into clean, maintainable code 💻",
-    motto: "Code with purpose, learn without limits."
-};
+[![GitHub](https://img.shields.io/badge/GitHub-OsamaALHajj-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OsamaALHajj)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
+
+</div>
+
+## About
+
+- **Software developer at IOAPP since 2022** — shipping mobile, desktop, and internal tooling across client and in-house products.
+- **Maintainer of [Awesome Arabic AI](https://github.com/OsamaALHajj/awesome-arabic-ai)** — 110+ curated resources for Arabic LLMs, speech, OCR, and NLP.
+- Working at the intersection of **Flutter architecture** and **computer vision**, with a focus on Arabic-language AI.
+- Open to **remote engineering roles** and open-source collaboration.
+
+## Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-4A4A55?style=flat-square&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+## Selected Work
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[Awesome Arabic AI](https://github.com/OsamaALHajj/awesome-arabic-ai)** | Curated hub of 110+ Arabic AI resources — LLMs, datasets, benchmarks, speech, OCR. | `Markdown` |
+| **[Shark-Space](https://github.com/OsamaALHajj/Shark-Space)** | Mobile platform connecting entrepreneurs with investors through real-time chat and project showcases. | `Flutter` `Supabase` `Riverpod` |
+| **[FaceMaskAI](https://github.com/OsamaALHajj/FaceMaskAI)** | Detection system classifying mask compliance in images and video. | `PyTorch` `OpenCV` `Faster R-CNN` |
+
+<sub>Also built a set of Flutter learning apps for English-language practice, and contributed to multiple IOAPP client projects.</sub>
+
+## GitHub
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=OsamaALHajj&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OsamaALHajj&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Top languages" />
+
+</div>
+
+## Education & Recognition
+
+**B.Sc. Computer Science** — Thamar University, Yemen  
+🥈 2nd place, College of Computer Science & Informatics · 🏅 5th place, same college  
+**Certifications:** Supervised Learning with scikit-learn · C# Fundamentals (Microsoft / freeCodeCamp) · Power BI (Satr) · Data Analysis with Excel (Edraak) · Cybersecurity (Resalah)
+
+<div align="center">
+
+<sub>“Code with purpose, learn without limits.”</sub>
+
+</div>
